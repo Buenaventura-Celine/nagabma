@@ -1,0 +1,13 @@
+name: core
+description: Pure-Dart domain layer. Depends on nothing in this repo.
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.14.0
+
+resolution: workspace
+
+dev_dependencies:
+  test: ^1.25.0
+  lints: ^6.0.0

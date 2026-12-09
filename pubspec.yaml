@@ -1,0 +1,18 @@
+# Workspace root. Members are resolved together into one pubspec.lock.
+#
+# Dependency direction (enforced by tool/check_deps.dart):
+#   app  →  features  →  core
+# Nothing may depend "upward" (core knows nothing about features or app).
+name: nagabma_workspace
+publish_to: 'none'
+
+environment:
+  sdk: ^3.14.0
+
+workspace:
+  - app
+  - packages/core
+  - packages/features
+
+dev_dependencies:
+  yaml: ^3.1.0
